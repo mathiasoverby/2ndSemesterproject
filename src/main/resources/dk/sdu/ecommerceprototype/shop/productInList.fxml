@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="65.0" prefWidth="533.0" spacing="10.0" style="-fx-background-color: white;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/21" fx:controller="dk.sdu.ecommerceprototype.shop.frontend.ProductInListController">
+   <children>
+      <ImageView fx:id="productImage" fitHeight="35.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../../../Documents/laptop.jpeg" />
+         </image></ImageView>
+      <VBox alignment="CENTER_LEFT" prefHeight="200.0" prefWidth="175.0">
+         <children>
+            <Label fx:id="productNameLabel" text="Product Name" />
+            <Label fx:id="shortDescriptionLabel" text="Short Description" />
+         </children>
+      </VBox>
+      <HBox alignment="CENTER_LEFT" prefHeight="65.0" prefWidth="175.0">
+         <children>
+            <Label fx:id="priceLabel" prefHeight="17.0" prefWidth="85.0" text="Price" />
+            <Label fx:id="saleLabel" prefWidth="85.0" text="Sale" />
+         </children>
+      </HBox>
+      <ImageView fx:id="productInfoImage" fitHeight="23.0" fitWidth="23.0" onMouseClicked="#goToDetailedProduct" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../java/dk/sdu/ecommerceprototype/shop/images/info.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <ImageView fx:id="addToBasketImage" fitHeight="50.0" fitWidth="35.0" onMouseClicked="#addToBasket" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../java/dk/sdu/ecommerceprototype/shop/images/add-to-cart.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+   </children>
+</HBox>

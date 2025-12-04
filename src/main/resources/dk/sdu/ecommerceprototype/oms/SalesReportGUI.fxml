@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="dk.sdu.ecommerceprototype.oms.SalesReportGUI"
+      prefWidth="300" prefHeight="200" alignment="CENTER">
+ <children>
+  <Button fx:id="dailyReportButton" text="Daily Report" onAction="#showDailyReport"/>
+  <Button fx:id="weeklyReportButton" text="Weekly Report" onAction="#showWeeklyReport"/>
+  <Button fx:id="monthlyReportButton" text="Monthly Report" onAction="#showMonthlyReport"/>
+  <Button fx:id="quarterlyReportButton" text="Quarterly Report" onAction="#showQuarterlyReport"/>
+  <Button fx:id="yearlyReportButton" text="Yearly Report" onAction="#showYearlyReport"/>
+  <Button fx:id="exitButton" text="Exit" onAction="#exitApplication"/>
+ </children>
+</VBox>

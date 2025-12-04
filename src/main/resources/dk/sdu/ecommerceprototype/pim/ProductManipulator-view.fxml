@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="516.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="dk.sdu.ecommerceprototype.pim.ProductManipulatorView">
+   <children>
+      <VBox layoutX="31.0" layoutY="28.0" prefHeight="234.0" prefWidth="125.0">
+         <children>
+            <Label prefHeight="17.0" prefWidth="123.0" text="Product Id:" />
+            <Label prefHeight="17.0" prefWidth="123.0" />
+            <Label prefHeight="17.0" prefWidth="123.0" text="Product Name:" />
+            <Label prefHeight="17.0" prefWidth="123.0" />
+            <Label prefHeight="17.0" prefWidth="123.0" text="Product Description:" />
+            <Label prefHeight="17.0" prefWidth="123.0" />
+            <Label prefHeight="17.0" prefWidth="123.0" text="Product Category:" />
+            <Label prefHeight="17.0" prefWidth="123.0" />
+            <Label prefHeight="17.0" prefWidth="123.0" text="Product Price:" />
+         </children>
+      </VBox>
+      <TextField fx:id="txtId" layoutX="156.0" layoutY="22.0" />
+      <TextField fx:id="txtName" layoutX="156.0" layoutY="57.0" />
+      <TextField fx:id="txtDescription" layoutX="156.0" layoutY="91.0" />
+      <TextField fx:id="txtCategory" layoutX="156.0" layoutY="126.0" />
+      <TextField fx:id="txtPrice" layoutX="156.0" layoutY="162.0" />
+      <HBox layoutX="31.0" layoutY="200.0" prefHeight="100.0" prefWidth="533.0">
+         <children>
+            <Button fx:id="createBtn" mnemonicParsing="false" onAction="#createBtnAction" prefHeight="44.0" prefWidth="90.0" text="Create" />
+            <Label prefHeight="17.0" prefWidth="18.0" />
+            <Button fx:id="deleteBtn" mnemonicParsing="false" onAction="#deleteBtnAction" prefHeight="44.0" prefWidth="90.0" text="Delete" />
+            <Label prefHeight="17.0" prefWidth="18.0" />
+            <Button fx:id="updateBtn" mnemonicParsing="false" onAction="#updateBtnAction" prefHeight="44.0" prefWidth="90.0" text="Update" />
+            <Label prefHeight="17.0" prefWidth="18.0" />
+            <Button fx:id="getProduct" mnemonicParsing="false" onAction="#getProductAction" prefHeight="44.0" prefWidth="90.0" text="Get Product" />
+            <Label prefHeight="17.0" prefWidth="18.0" />
+            <Button fx:id="getAllProducts" mnemonicParsing="false" onAction="#getAllProductsAction" prefHeight="44.0" prefWidth="90.0" text="All Products" />
+         </children>
+      </HBox>
+      <TableView fx:id="productTableView" layoutX="31.0" layoutY="262.0" prefHeight="244.0" prefWidth="525.0">
+         <columns>
+            <TableColumn fx:id="idColumn" prefWidth="28.0" text="Id" />
+            <TableColumn fx:id="nameColumn" prefWidth="81.5999755859375" text="Name" />
+            <TableColumn fx:id="descriptionColumn" prefWidth="134.39996337890625" text="Description" />
+            <TableColumn fx:id="categoryColumn" prefWidth="69.60003662109375" text="Category" />
+            <TableColumn fx:id="priceColumn" prefWidth="59.99993896484375" text="basePrice" />
+            <TableColumn fx:id="basePriceColumn" prefWidth="63.20001220703125" text="discount" />
+         </columns>
+      </TableView>
+      <Label layoutX="385.0" layoutY="21.0" text="Product Manipulator">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

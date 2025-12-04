@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="750.0" prefWidth="1200.0" style="-fx-background-color: #e6e6e6;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="dk.sdu.ecommerceprototype.shop.frontend.FrontPageController">
+   <children>
+      <HBox alignment="CENTER" prefHeight="750.0" prefWidth="1200.0" spacing="25.0">
+         <children>
+            <ImageView fx:id="adOneImage" fitHeight="750.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../../java/dk/sdu/ecommerceprototype/shop/images/ad1.png" />
+               </image>
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+            </ImageView>
+            <VBox alignment="TOP_CENTER" prefHeight="750.0" prefWidth="225.0">
+               <children>
+                  <Label fx:id="labelSales1" alignment="CENTER" prefHeight="50.0" prefWidth="125.0">
+                     <font>
+                        <Font name="Al Nile Bold" size="24.0" />
+                     </font>
+                  </Label>
+                  <ListView fx:id="listOfCategories" onMouseClicked="#openCategory" prefHeight="685.0" prefWidth="341.0" />
+               </children>
+            </VBox>
+            <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="550.0">
+               <children>
+                  <Label fx:id="labelSales" alignment="CENTER" prefHeight="50.0" prefWidth="400.0" text="Deals" textFill="RED">
+                     <font>
+                        <Font name="Lucida Grande Bold" size="24.0" />
+                     </font>
+                  </Label>
+                  <ScrollPane prefHeight="685.0" prefWidth="475.0">
+                     <content>
+                        <VBox fx:id="productsOnSaleVBox" prefHeight="685.0" prefWidth="533.0" />
+                     </content>
+                  </ScrollPane>
+               </children>
+            </VBox>
+            <ImageView fx:id="adTwoImage" fitHeight="750.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../../java/dk/sdu/ecommerceprototype/shop/images/ad2.png" />
+               </image>
+            </ImageView>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

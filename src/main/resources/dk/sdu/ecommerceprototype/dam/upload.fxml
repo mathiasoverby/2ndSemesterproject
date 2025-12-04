@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="701.0" prefWidth="944.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="dk.sdu.ecommerceprototype.dam.MediaUploader">
+   <children>
+      <TabPane fx:id="tabPane" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <tabs>
+            <Tab closable="false" text="Explore">
+               <content>
+                  <SplitPane dividerPositions="0.29797979797979796" prefHeight="635.0" prefWidth="863.0">
+                    <items>
+                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="498.0">
+                           <children>
+                              <VBox maxHeight="1.7976931348623157E308" prefHeight="464.0" prefWidth="249.0" AnchorPane.bottomAnchor="14.0" AnchorPane.leftAnchor="14.0" AnchorPane.rightAnchor="14.0" AnchorPane.topAnchor="14.0">
+                                 <children>
+                                    <HBox fx:id="breadCrumb" prefHeight="22.0" prefWidth="247.0" />
+                                    <TableView fx:id="mediaTable" maxHeight="1.7976931348623157E308" prefHeight="343.0" prefWidth="247.0" VBox.vgrow="ALWAYS">
+                                      <columns>
+                                         <TableColumn fx:id="iconColumn" prefWidth="40.0" />
+                                         <TableColumn fx:id="nameColumn" prefWidth="119.0" text="Name" />
+                                      </columns>
+                                    </TableView>
+                                    <HBox alignment="CENTER_LEFT" prefHeight="36.0" prefWidth="247.0" spacing="10.0">
+                                       <children>
+                                          <Button fx:id="uploadButton" mnemonicParsing="false" onAction="#uploadImage" text="Upload" />
+                                          <Button fx:id="createFolderButton" mnemonicParsing="false" onAction="#showCreateFolderDialog" text="Create folder" />
+                                          <Button fx:id="deleteFolderButton" mnemonicParsing="false" onAction="#deleteFolder" text="Delete folder" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </AnchorPane>
+                      <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="691.0" prefWidth="742.0">
+                           <children>
+                              <ImageView fx:id="currentImageView" fitHeight="127.0" fitWidth="178.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="15.0" AnchorPane.topAnchor="15.0" />
+                              <Label fx:id="currentImageTitle" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" wrapText="true" AnchorPane.leftAnchor="14.0" AnchorPane.topAnchor="14.0">
+                                 <font>
+                                    <Font name="Helvetica" size="25.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="lastEdited" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" wrapText="true" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="80.0">
+                                 <font>
+                                    <Font name="Helvetica" size="12.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="uploadedLabel" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" wrapText="true" AnchorPane.leftAnchor="10.0" AnchorPane.topAnchor="60.0">
+                                 <font>
+                                    <Font name="Helvetica" size="12.0" />
+                                 </font>
+                              </Label>
+                              <Button fx:id="Editbutton" mnemonicParsing="false" onMouseClicked="#EditButton" prefHeight="25.0" prefWidth="48.0" text="Edit" AnchorPane.bottomAnchor="9.0" AnchorPane.rightAnchor="6.0" />
+                              <Button fx:id="dltmedia" mnemonicParsing="false" onMouseClicked="#deleteImage" text="Delete" AnchorPane.bottomAnchor="1.0" AnchorPane.leftAnchor="0.0" />
+                              <VBox layoutX="51.0" layoutY="290.0" spacing="15.0" AnchorPane.bottomAnchor="249.0" AnchorPane.leftAnchor="51.0" AnchorPane.rightAnchor="46.0">
+                                 <children>
+                                    <TableView fx:id="productAssociationTable" prefHeight="93.0" prefWidth="563.0">
+                                      <columns>
+                                        <TableColumn fx:id="productIdColumn" prefWidth="75.0" text="ProductId" />
+                                      </columns>
+                                    </TableView>
+                                    <HBox spacing="15.0">
+                                       <children>
+                                          <Button fx:id="createAssociatioButton" mnemonicParsing="false" onAction="#createProductAssociation" text="Associate product" visible="false" />
+                                          <Button fx:id="deleteAssociationButton" mnemonicParsing="false" onAction="#deleteAssociation" text="Delete" visible="false" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                              <TableView fx:id="AttributeTable" prefHeight="136.0" prefWidth="152.0" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="50.0" AnchorPane.rightAnchor="50.0">
+                                <columns>
+                                  <TableColumn fx:id="Attributes" prefWidth="559.0" text="Attributes" />
+                                </columns>
+                              </TableView>
+                              <Button fx:id="SetAttributes" layoutX="50.0" layoutY="609.0" mnemonicParsing="false" onAction="#setAttributes" text="Create attribute" AnchorPane.bottomAnchor="65.0" AnchorPane.leftAnchor="50.0" />
+                              <Button fx:id="DeleteAttribute" layoutX="556.0" layoutY="582.0" mnemonicParsing="false" onAction="#deleteAttribute" text="Delete" visible="false" AnchorPane.bottomAnchor="65.0" AnchorPane.rightAnchor="53.0" />
+                           </children>
+                        </AnchorPane>
+                    </items>
+                  </SplitPane>
+               </content>
+            </Tab>
+             <Tab closable="false" text="Search">
+               <content>
+                  <SplitPane prefHeight="200.0" prefWidth="200.0">
+                     <items>
+                        <AnchorPane prefHeight="200.0" prefWidth="200.0">
+                           <children>
+                              <TextField fx:id="searchBar" prefHeight="25.0" prefWidth="288.0" />
+                              <Button fx:id="searchButton" layoutX="288.0" mnemonicParsing="false" onAction="#search" text="Search" />
+                              <TableView fx:id="searchResults" layoutX="1.0" layoutY="27.0" prefHeight="640.0" prefWidth="944.0" AnchorPane.bottomAnchor="5.0" AnchorPane.leftAnchor="1.0" AnchorPane.rightAnchor="-1.0" AnchorPane.topAnchor="27.0">
+                                <columns>
+                                  <TableColumn fx:id="searchResultPreview" prefWidth="40.0" />
+                                  <TableColumn fx:id="searchResultName" prefWidth="75.0" text="Name" />
+                                    <TableColumn fx:id="searchResultID" prefWidth="200" text="ID" />
+                                    <TableColumn fx:id="searchResultFiletype" prefWidth="75.0" text="Filetype" />
+                                    <TableColumn fx:id="searchResultUploaded" prefWidth="90.0" text="Uploaded at" />
+                                    <TableColumn fx:id="searchActions" prefWidth="90.0" />
+                                </columns>
+                              </TableView>
+                              <Button layoutX="340.0" mnemonicParsing="false" onAction="#clearSearch" text="Clear" />
+                           </children>
+                        </AnchorPane>
+                     </items>
+                  </SplitPane>
+               </content>
+             </Tab>
+         </tabs>
+      </TabPane>
+   </children>
+</AnchorPane>

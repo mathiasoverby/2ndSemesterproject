@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox alignment="CENTER" prefHeight="100.0" prefWidth="933.0" spacing="25.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="dk.sdu.ecommerceprototype.shop.frontend.ProductInBasketController">
+   <children>
+      <ImageView fx:id="productImage" fitHeight="100.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../../../../../Documents/laptop.jpeg" />
+         </image>
+      </ImageView>
+      <VBox alignment="CENTER" prefHeight="100.0" prefWidth="280.0">
+         <children>
+            <Label fx:id="productNameLabel" prefWidth="300.0" text="Product name" />
+            <Label fx:id="shortDescriptionLabel" prefWidth="300.0" text="Short description" />
+         </children>
+      </VBox>
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="100.0">
+         <children>
+            <Label prefWidth="50.0" text="Stock:" />
+            <Label fx:id="stockLabel" prefWidth="50.0" text="100" />
+         </children>
+      </HBox>
+      <Label fx:id="priceLabel" text="1,000,-" />
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="123.0">
+         <children>
+            <TextField fx:id="quantityTextField" editable="false" prefHeight="26.0" prefWidth="40.0" />
+            <VBox alignment="CENTER" prefHeight="100.0" prefWidth="35.0" spacing="5.0">
+               <children>
+                  <ImageView fx:id="incrementImage" fitHeight="20.0" fitWidth="20.0" onMouseClicked="#incrementQuantityOfProduct" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../java/dk/sdu/ecommerceprototype/shop/images/up.png" />
+                     </image>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </ImageView>
+                  <ImageView fx:id="decrementImage" fitHeight="20.0" fitWidth="20.0" onMouseClicked="#decrementQuantityOfProduct" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../../../java/dk/sdu/ecommerceprototype/shop/images/down.png" />
+                     </image>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </ImageView>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <ImageView fx:id="productInfoImage" fitHeight="25.0" fitWidth="25.0" onMouseClicked="#goToDetailedProduct" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../java/dk/sdu/ecommerceprototype/shop/images/info.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+      <ImageView fx:id="removeProductImage" fitHeight="50.0" fitWidth="45.0" onMouseClicked="#deleteAllFromBasket" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../../../java/dk/sdu/ecommerceprototype/shop/images/add-to-cart.png" />
+         </image>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </ImageView>
+   </children>
+</HBox>

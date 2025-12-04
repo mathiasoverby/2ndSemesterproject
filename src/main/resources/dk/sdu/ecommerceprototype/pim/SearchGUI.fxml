@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="dk.sdu.ecommerceprototype.pim.SearchGUI">
+    <top>
+        <VBox spacing="5.0" BorderPane.alignment="CENTER">
+            <children>
+                <HBox spacing="5.0">
+                    <children>
+                        <Label text="Product Name:" />
+                        <TextField fx:id="nameField" />
+                    </children>
+                </HBox>
+                <HBox spacing="5.0">
+                    <children>
+                        <Label text="Min Price:" />
+                        <TextField fx:id="minPriceField" />
+                    </children>
+                </HBox>
+                <HBox spacing="5.0">
+                    <children>
+                        <Label text="Max Price:" />
+                        <TextField fx:id="maxPriceField" />
+                    </children>
+                </HBox>
+                <HBox spacing="5.0">
+                    <children>
+                        <Label text="Category:" />
+                        <TextField fx:id="categoryField" />
+                    </children>
+                </HBox>
+                <Button mnemonicParsing="false" onAction="#performSearch" text="Search" />
+            </children>
+        </VBox>
+    </top>
+    <center>
+        <ScrollPane>
+            <content>
+                <TextArea fx:id="resultArea" editable="false" />
+            </content>
+        </ScrollPane>
+    </center>
+</BorderPane>
